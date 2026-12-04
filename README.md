@@ -1,39 +1,35 @@
 # Maaz Murtaza
 
-### Software engineer · Backend systems · Applied AI · Quantitative research
+**Technology consulting · Software engineering · Applied AI**
 
-I build software that makes complex decisions **inspectable, reliable and testable**.
+I’m a software engineer and the founder of Quantus AI, an early-stage consultancy. My focus is helping UK businesses decide which parts of a workflow are worth automating and where the people doing the work still need the final say.
 
-I'm a Software Engineering graduate from **Anglia Ruskin University (BSc Hons, 2:1)** and a former Software Engineering Placement Engineer at **Ovarro**, where I worked on telemetry systems, software integration and a large historical-data migration.
+During my software engineering placement at **Ovarro**, I used Bash to automate archive processing for a historical telemetry migration of roughly **6 TB**. Row-count checks and progress reports helped the team see which files had failed and what still needed attention. I also worked on telemetry software, API and SQL integration, and QA.
 
-My independent projects range from workflow engines and desktop applications to interactive simulations and graph-based financial research. I care about what systems actually do—not just what their demos promise.
+## Selected projects
 
----
+### Telemetry Bridge
 
-## Selected engineering work
+When a migration stops halfway through, how can an operations team tell whether the replay worked? In this independent project, I submitted the same **10,000 synthetic readings** twice in a local experiment. The destination held 10,000 distinct records. Comparing every identifier and its content with the source found **zero missing, extra or changed records**. AWS remains a proposed deployment target. [Read the case study](./Telemetry-Bridge.md)
 
-| Project | Engineering challenge | Evidence and status |
-| :--- | :--- | :--- |
-| **Atlas** | Persisted workflows, versioned artifacts, human review and dependency invalidation | Private · Deterministic MVP; 54 tests passed in a short-path audit. Hosted providers are not integrated. |
-| **Companion** | C#/.NET desktop runtime, image processing and data-only package validation | Private and proprietary · Working prototype; 493 automated tests passed. Native desktop acceptance remains open. |
-| **[brAIn](https://github.com/M-AI-Z/brAIn)** | Offline Godot game where learners predict, test and inspect an agent's decisions | Playable single-scenario demo; 356 assertions and 511 repository checks passed. |
-| **FINN** | React Native/Django REST personal-finance application with experimental ML | Private · Academic prototype using synthetic data; no live banking integration. |
-| **Graph-based equity research** | Sparse graph diffusion, persistent homology and constrained portfolio allocation | Private research/paper-trading prototype. Performance attribution remains unresolved. |
+### brAIn
 
-*brAIn is the public project linked here. Atlas, Companion, FINN and graph-based equity research remain private; their implementations are not publicly downloadable. Any future public showcases would require separate approval and contain documentation only.*
+In this offline Godot demo, learners predict when a guard will warn them, change its policy and walk the same route again. In the documented example, one preset triggers a warning at about 300 pixels and another at 420. A decision inspector shows the observations and scores behind each warning. [Try the experiment in brAIn](https://github.com/M-AI-Z/brAIn#gameplay-and-investigation)
 
-## Experience
+### Atlas
 
-**Ovarro — Software Engineering Placement**  
-Java, C++, Python, SQL and Bash across telemetry software, API/SQL integration, automation, QA and migration work.
+If an input changes after a reviewer approves a piece of work, which later steps need another look? Atlas is a private workflow prototype that keeps versions, records human review and flags dependent work when its inputs change. A focused audit of one workflow path passed 54 tests. The prototype runs without a hosted AI provider.
 
-**Quantus AI — Founder**  
-Exploring practical workflow automation and responsible AI adoption for UK businesses. Early-stage research, technical evaluation and prototypes—not claimed production deployments.
+## Other engineering work
 
-## Tools I work with
+- **Companion** is a private C#/.NET desktop prototype for image processing and content-package validation. Its automated checks cover the prototype, with native desktop acceptance testing still open.
+- **FINN** is my academic personal-finance prototype. It uses React Native, Django REST and synthetic data to explore financial workflows and experimental machine learning.
+- **Graph-based equity research** explores portfolio allocation in a private paper-trading prototype. Attribution of the strategy’s performance remains unresolved.
 
-`Python` · `Java` · `C++` · `C#/.NET` · `SQL` · `TypeScript` · `React Native` · `Django REST` · `Godot` · `SciPy` · `CVXPY`
+**Background** · BSc (Hons) Software Engineering, 2:1, Anglia Ruskin University.
 
----
+**Tools** · Python, Java, C++, C#/.NET, Bash, SQL, TypeScript, React Native, Django REST, Godot, SciPy and CVXPY.
 
-**Connect:** [LinkedIn](https://www.linkedin.com/in/maaz-murtaza/) · [Quantus AI](https://quantusai.co.uk/) · [GitHub](https://github.com/M-AI-Z)
+Public showcases of private projects are documentation-only and require separate approval.
+
+[LinkedIn](https://www.linkedin.com/in/maaz-murtaza/) · [Quantus AI](https://quantusai.co.uk/) · [GitHub](https://github.com/M-AI-Z)
